@@ -1,0 +1,27 @@
+{
+  "name": "vba-model-context-protocol",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for VBA code documentation generation",
+  "type": "module",
+  "main": "mcp-server.js",
+  "scripts": {
+    "start": "node mcp-server.js",
+    "validate": "node validate.js",
+    "test": "echo \"Run with MCP client to test functionality\""
+  },
+  "keywords": [
+    "vba",
+    "documentation",
+    "mcp",
+    "model-context-protocol",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
